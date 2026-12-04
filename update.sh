@@ -1,6 +1,6 @@
 #!/bin/bash
 echo "1. Merender laporan web ke index.html..."
-quarto render main.qmd --to html -o index.html
+quarto render index.py --to html -o index.html
 
 echo "2. Membuat halaman depan README.md dengan link ke web..."
 cat << 'MD' > README.md
