@@ -2,7 +2,7 @@
 
 Laporan analisis data interaktif lengkap dengan tabel statistik, pengujian regresi, dan visualisasi grafik dapat dibaca langsung melalui halaman web berikut:
 
-👉 **[Buka Laporan Analisis Interaktif](https://admlikkdev.github.io/tugas-statistika-analisis-data/)**
+👉 **[Buka Laporan Analisis Interaktif](https://github.com/admlikkDev/analisis-layanan-maxim-ft-untirta/)**
 
 ---
 
