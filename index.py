@@ -1,13 +1,12 @@
 # %% [markdown]
 # ---
 # title: "Pengaruh Kemudahan Aplikasi, Tarif, serta Waktu Tunggu & Keamanan Layanan Maxim terhadap Kepuasan Mahasiswa FT Untirta"
-# author: "
-#   1. Adam Malik Ibrahim 3337260163
-#   2. Aulia Nurfadilah - 3337260033
-#   3. Agnan Qolbi 3337260169
-#   4. Ayu Nursyifa - 3337260032
-#   5. Rizky Gusni Saputra - 3337260001 
-#"
+# author:
+#   - "1. Adam Malik Ibrahim (3337260163)"
+#   - "2. Aulia Nurfadilah (3337260033)"
+#   - "3. Agnan Qolbi (3337260169)"
+#   - "4. Ayu Nursyifa (3337260032)"
+#   - "5. Rizky Gusni Saputra (3337260001)"
 # date: "2026-12-04"
 # format:
 #   html:
