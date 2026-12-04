@@ -1,2 +1,2 @@
-*.html linguist-generated
-index_files/** linguist-generated
+index.html linguist-generated=true
+index_files/** linguist-generated=true
