@@ -1,3 +1,5 @@
 index.py linguist-language=Python
-index.html linguist-generated=true linguist-documentation=true
-index_files/** linguist-generated=true linguist-documentation=true
+*.html linguist-detectable=false
+*.html linguist-vendored=true
+index_files/** linguist-vendored=true
+gambar/** linguist-vendored=true
