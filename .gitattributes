@@ -1,5 +1,2 @@
-cat << 'EOF' > .gitattributes
-index.html linguist-generated=true
-index_files/** linguist-generated=true
-README.md linguist-generated=true
-EOF
+*.html linguist-generated
+index_files/** linguist-generated
