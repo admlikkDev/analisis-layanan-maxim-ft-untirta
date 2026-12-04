@@ -14,7 +14,7 @@ Laporan analisis data interaktif lengkap dengan tabel statistik, pengujian regre
 
 ### Ringkasan File dalam Repositori
 * `index.html` — Halaman laporan utama yang telah di-render.
-* `main.qmd` — Kode sumber analisis (Python & Quarto).
+* `index.py` — Kode sumber analisis (Python & Quarto).
 * `PENGARUH TARIF, WAKTU TUNGGU, DAN KEAMANAN LAYANAN MAXIM TERHADAP KEPUASAN MAHASISWA FAKULTAS TEKNIK UNTIRTA.csv` — Dataset kuesioner ($n = 47$).
 MD
 
